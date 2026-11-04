@@ -2,7 +2,7 @@
 
 export const SITE_TITLE = 'Alberto Castro · Data & BI Analyst';
 export const SITE_DESCRIPTION =
-	'Alberto Castro: software engineer moving into data analytics. Portfolio of SQL Server, Python and Power BI projects, from API ingestion to dashboard. Based in Costa Rica, open to remote roles.';
+	'Alberto Castro: software engineer with 6+ years of experience moving into data analysis and business intelligence. Portfolio of SQL, Python, ETL, Power BI and Looker Studio projects, from raw data to dashboard. Based in Costa Rica, open to remote roles.';
 
 export const EMAIL = 'ajcastro9726@gmail.com';
 export const LINKEDIN_URL =

@@ -16,4 +16,12 @@ export default defineConfig({
     },
     
     integrations: [react()],
+
+    // Código con colores para tema claro y oscuro (se elige según data-theme en global.css)
+    markdown: {
+        shikiConfig: {
+            themes: { light: 'github-light', dark: 'github-dark' },
+            defaultColor: false,
+        },
+    },
 });

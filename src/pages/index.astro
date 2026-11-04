@@ -19,9 +19,10 @@ const others = projects.filter((p) => !p.data.featured);
 			<p class="kicker">Data &amp; BI Analyst</p>
 			<h1 class="hero-title">From raw data to <em>reports</em> teams can act on.</h1>
 			<p class="lede">
-				I’m Alberto Castro, a software engineer moving into data analytics. For 6+ years I’ve built API-driven
-				data components for U.S. and U.K. clients. This portfolio shows end-to-end work in SQL, Python and
-				Power BI.
+				I’m Alberto Castro, a software engineer moving into data analysis and business intelligence. For 6+
+				years I’ve written production code that extracts, filters and validates API data for U.S., U.K. and
+				Canadian clients. This portfolio shows end-to-end work in SQL, Python, ETL, Power BI and Looker
+				Studio, including an independent project for a real small business.
 			</p>
 			<div class="btn-row">
 				<a href="#work" class="btn btn-primary">See projects</a>
@@ -35,7 +36,7 @@ const others = projects.filter((p) => !p.data.featured);
 
 	<section class="container" aria-label="Highlights">
 		<dl class="highlights">
-			<div><dt>6+ years</dt><dd>software engineering for U.S. &amp; U.K. clients</dd></div>
+			<div><dt>6+ years</dt><dd>software engineering for U.S., U.K. &amp; Canadian clients</dd></div>
 			<div><dt>ES · EN · PT</dt><dd>native · professional (B2) · fluent</dd></div>
 			<div><dt>Costa Rica</dt><dd>open to remote or hybrid roles (UTC−6)</dd></div>
 			<div><dt>B.Sc.</dt><dd>Software Engineering, UTN</dd></div>
@@ -69,22 +70,25 @@ const others = projects.filter((p) => !p.data.featured);
 			</div>
 			<div class="about-body">
 				<p>
-					I’ve been a developer at Encora (now Coforge) since 2020. Part of that work is building data providers
-					that pull, transform and validate data from external APIs. They act as production ETL steps that feed
-					personalized campaigns in Braze and Marketo for U.S. and U.K. clients. I also coordinate technical
-					deliveries and write documentation for international teams.
+					I’ve been a developer at Encora (now Coforge) since 2020. Part of that work is building production data
+					providers that extract data from external APIs, apply business logic (such as date-range filtering)
+					and validate the output. They work as ETL steps that deliver campaign-ready datasets to Braze and
+					Marketo for U.S., U.K. and Canadian clients. I also gather requirements with design, engineering and
+					PM teams and write technical documentation for international teams.
 				</p>
 				<p>
-					I’m now applying that background to analytics: SQL modeling, DAX and reports that answer a business
-					question. I’m looking for Data Analyst, BI Analyst or Reporting Analyst roles.
+					I’m now applying that background to analytics: data cleaning, data-quality checks, SQL modeling, DAX
+					and reports that answer a business question. I’ve also built a weekly reporting pipeline for a small
+					business owner who is not technical. I’m looking for Data Analyst, BI Analyst or Reporting Analyst
+					roles.
 				</p>
 				<h3 class="toolkit-title">Toolkit</h3>
 				<dl class="toolkit">
-					<div><dt>SQL</dt><dd>SQL Server / T-SQL, PostgreSQL, MySQL · CTEs, window functions, views, data modeling</dd></div>
-					<div><dt>Power BI</dt><dd>DAX (CALCULATE, RANKX, time intelligence), Power Query, data modeling, Power BI Service</dd></div>
-					<div><dt>Python</dt><dd>pandas, NumPy, requests, pyodbc, Matplotlib</dd></div>
-					<div><dt>Data integration</dt><dd>REST APIs, data validation, Braze, Marketo</dd></div>
-					<div><dt>Workflow</dt><dd>Excel (advanced), Git, GitLab, GitHub, Jira</dd></div>
+					<div><dt>SQL</dt><dd>SQL Server / T-SQL, PostgreSQL, MySQL · CTEs, window functions, views · dimensional modeling (star schema)</dd></div>
+					<div><dt>BI &amp; reporting</dt><dd>Power BI (DAX, Power Query, data modeling, RLS), Looker Studio, dashboards, Advanced Excel, Google Sheets</dd></div>
+					<div><dt>Python</dt><dd>pandas, NumPy, requests, pyodbc, Pydantic</dd></div>
+					<div><dt>Data engineering</dt><dd>REST APIs, ETL, data validation, data quality, LLM APIs (Gemini), BigQuery (basic)</dd></div>
+					<div><dt>Workflow</dt><dd>Git, GitLab, GitHub, Jira, Agile/Scrum, Braze, Marketo</dd></div>
 				</dl>
 			</div>
 		</div>
@@ -98,7 +102,7 @@ const others = projects.filter((p) => !p.data.featured);
 		<ul class="cert-summary">
 			<li>
 				<h3>Power BI &amp; Data Analysis</h3>
-				<p>Microsoft Learn · 3 learning paths, verifiable public transcript</p>
+				<p>Microsoft Learn · 7 learning paths covering the PL-300 curriculum, verifiable public transcript</p>
 			</li>
 			<li>
 				<h3>Azure Data</h3>

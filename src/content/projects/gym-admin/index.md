@@ -7,7 +7,7 @@ tags: [SQL Server, T-SQL, Data Modeling, CTEs]
 cover: ./evidences/ERD.png
 coverAlt: Entity relationship diagram of the gym database
 repo: https://gitlab.com/acastro97/gym_bd_admin
-order: 3
+order: 4
 ---
 
 ## Technical objective

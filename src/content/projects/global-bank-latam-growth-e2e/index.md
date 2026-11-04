@@ -8,7 +8,7 @@ cover: ./evidences/nominal.png
 coverAlt: Power BI bar chart of cumulative nominal GDP by Latin American country, 2020–2024
 repo: https://gitlab.com/acastro97/automated-api-data-pipeline-business-intelligence-dashboard
 featured: true
-order: 1
+order: 2
 ---
 
 ## Technical objective

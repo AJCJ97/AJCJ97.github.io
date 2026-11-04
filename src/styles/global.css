@@ -804,6 +804,16 @@ h3 {
 	background: none;
 }
 
+/* Shiki dual theme: dark by default, light when data-theme="light" */
+.astro-code,
+.astro-code span {
+	color: var(--shiki-dark);
+}
+:root[data-theme='light'] .astro-code,
+:root[data-theme='light'] .astro-code span {
+	color: var(--shiki-light);
+}
+
 .prose table {
 	display: block;
 	width: 100%;

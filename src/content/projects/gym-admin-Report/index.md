@@ -6,7 +6,7 @@ category: Business intelligence
 tags: [Power BI, DAX, Power Query, SQL Server]
 cover: ./evidences/ProductSales.png
 coverAlt: Power BI report showing product sales by office
-order: 3
+order: 5
 ---
 
 ## Technical objective

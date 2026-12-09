@@ -4,7 +4,7 @@ description: Weekly Python pipeline that turns photos of handwritten production 
 pubDate: 2026-10-01
 category: Data pipeline & reporting
 tags: [Python, Gemini API, Pydantic, Google Sheets, Looker Studio, GitLab]
-cover: ./evidences/architecture.png
+cover: ./evidences/cover.png
 coverAlt: Six-step pipeline diagram from handwritten sheet photos to a Looker Studio report
 featured: true
 order: 1

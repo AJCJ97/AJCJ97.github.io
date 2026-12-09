@@ -4,7 +4,7 @@ description: A scheduled pipeline I designed and directed, built with Claude age
 pubDate: 2026-11-15
 category: AI automation & data pipeline
 tags: [Claude agents, LLM, Scheduled tasks, Connectors, JSON database, Prompt design, Human-in-the-loop]
-cover: ./evidences/architecture.png
+cover: ./evidences/cover.png
 coverAlt: Six-step pipeline diagram from scheduled runs to a scored job dashboard
 featured: true
 order: 3

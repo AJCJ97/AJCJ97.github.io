@@ -4,7 +4,7 @@ description: At work, I connected Claude to our team's tools through connectors 
 pubDate: 2026-10-15
 category: AI applications & integrations
 tags: [Claude, MCP, Tool-calling, Jira, GitLab, Confluence, Slack, Prompt design, Guardrails]
-cover: ./evidences/architecture.png
+cover: ./evidences/cover.png
 coverAlt: Six-step diagram of a Claude assistant calling Jira, GitLab, Confluence and Slack through connectors and an MCP server
 featured: true
 order: 4

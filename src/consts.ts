@@ -1,8 +1,8 @@
 // Site-wide data, imported by layouts and pages.
 
-export const SITE_TITLE = 'Alberto Castro · Data & BI Analyst';
+export const SITE_TITLE = 'Alberto Castro · Data, BI & AI applications';
 export const SITE_DESCRIPTION =
-	'Alberto Castro: software engineer with 6+ years of experience moving into data analysis and business intelligence. Portfolio of SQL, Python, ETL, Power BI and Looker Studio projects, from raw data to dashboard. Based in Costa Rica, open to remote roles.';
+	'Alberto Castro: software engineer with 6+ years of experience moving into data engineering, analytics and AI applications. Portfolio of SQL, Python, ETL, Power BI and LLM/MCP projects built on real data. Based in Costa Rica, open to remote roles.';
 
 export const EMAIL = 'ajcastro9726@gmail.com';
 export const LINKEDIN_URL =

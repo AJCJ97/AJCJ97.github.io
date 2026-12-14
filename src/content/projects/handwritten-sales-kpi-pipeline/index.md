@@ -31,6 +31,8 @@ The business records production and sales by hand. Each week, for every product 
 5. **Load for review** — rows are appended to an 11-column review sheet in Google Sheets, where I check them before they reach the report, because handwriting OCR can still misread a digit.
 6. **Audit and report** — a weekly summary compares the current ISO week with the previous one and checks the reconciliation rule **production = sales + leftovers + waste**. Mismatches are counted and flagged in the report. Processed photos move to a separate folder, so each run only picks up new sheets.
 
+![One product-day followed from the handwritten sheet to Gemini JSON, cleaning and matching, the review sheet and the weekly audit](./evidences/data-flow.png)
+
 ```python
 # Simplified schema: Gemini returns JSON that must match it
 class RegistroDiario(BaseModel):   # one product, one day

@@ -21,13 +21,15 @@ How do Latin American economies compare after 2020? Nominal GDP shows **scale**;
 
 ## Solution
 
-![Pipeline architecture: World Bank API to Python, SQL Server and Power BI](./evidences/graph.png)
+![Pipeline architecture: extract with requests, transform with pandas, load to SQL Server, model in a T-SQL view, report in Power BI](./evidences/architecture.png)
 
 1. **Extract** — Python (`requests`) calls the World Bank REST API for nominal GDP in current US$ (`NY.GDP.MKTP.CD`) and annual real GDP growth (`NY.GDP.MKTP.KD.ZG`), for 18 ISO3 country codes.
 2. **Transform** — pandas flattens the JSON response, keeps country, year and value, casts types and drops empty records.
 3. **Load** — SQLAlchemy + pyodbc write both datasets to SQL Server tables (full reload on each run).
 4. **Model** — the view `vw_fact_gdp_latam` exposes both indicators to Power BI as one analytical layer.
 5. **Measure** — DAX ranks countries with `RANKX` over `ALL(Country)`, so rankings stay correct when a visual is filtered, and builds formatted KPI cards for the leader, total and lowest values.
+
+![One record followed from the World Bank JSON response to a pandas DataFrame, SQL Server tables, the analytical view and the DAX ranking](./evidences/data-flow.png)
 
 ```dax
 Ranking_Growth =
